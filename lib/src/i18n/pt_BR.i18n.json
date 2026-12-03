@@ -1,0 +1,79 @@
+{
+  "common": {
+    "cancel": "Cancelar",
+    "retry": "Tentar novamente"
+  },
+  "sheets": {
+    "title": "Referência rápida",
+    "description": "Aqui estão alguns guias de consulta rápida (cheat sheets) e referências práticas contribuídas por entusiastas do código aberto.",
+    "appbar": {
+      "suffix": "guia de consulta rápida"
+    },
+    "search": {
+      "hint": "Buscar guia de consulta rápida"
+    }
+  },
+  "coupons": {
+    "title": "Cupons",
+    "labels": {
+      "get_course": "Obter curso",
+      "duration": "{hours} horas"
+    },
+    "time": {
+      "minutes_ago(param=m)": {
+        "zero": "Agora mesmo",
+        "one": "Há 1 minuto",
+        "other": "{m} minutos atrás"
+      },
+      "hours_ago(param=h)": {
+        "one": "Há uma hora",
+        "other": "Há {h} horas"
+      },
+      "days_ago(param=d)": {
+        "one": "Há 1 dia",
+        "other": "Há {d} dias"
+      }
+    }
+  },
+  "settings": {
+    "title": "Configurações",
+    "sections": {
+      "general": "Geral",
+      "more": "Mais Opções"
+    },
+    "language": "Idioma",
+    "theme": {
+      "title": "Tema",
+      "light": "Claro",
+      "dark": "Escuro",
+      "system": "Sistema"
+    },
+    "links": {
+      "author": "Autor",
+      "thanks": "Agradecimentos",
+      "contribute": "Colabore",
+      "report": "Reportar um problema"
+    }
+  },
+  "navigation": {
+    "sheets": "Cheatsheets",
+    "coupons": "Cupons",
+    "settings": "Configurações"
+  },
+  "errors": {
+    "labels": {
+      "oops": "Ops!"
+    },
+    "actions": {
+      "report_issue": "Reportar um problema"
+    },
+    "messages": {
+      "not_found": "Não conseguimos encontrar o que você procura.",
+      "unavailable": "O recurso solicitado não está disponível.",
+      "unknown": "Algo deu errado. Por favor, tente novamente mais tarde."
+    }
+  },
+  "community": {
+    "contribute": "Faça parte deste projeto de código aberto! Ajude-nos a tornar este aplicativo incrível!"
+  }
+}
