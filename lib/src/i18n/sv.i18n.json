@@ -1,0 +1,79 @@
+{
+  "common": {
+    "cancel": "Avbryt",
+    "retry": "Försök igen"
+  },
+  "sheets": {
+    "title": "Snabbreferens",
+    "description": "Här hittar du lathundar och snabbreferenser som bidragsgivare inom öppen källkod har delat med sig av.",
+    "appbar": {
+      "suffix": "lathund"
+    },
+    "search": {
+      "hint": "Sök efter lathund"
+    }
+  },
+  "coupons": {
+    "title": "Kuponger",
+    "labels": {
+      "get_course": "Skaffa kursen",
+      "duration": "{hours} timmar"
+    },
+    "time": {
+      "minutes_ago(param=m)": {
+        "zero": "Just nu",
+        "one": "För 1 minut sedan",
+        "other": "För {m} minuter sedan"
+      },
+      "hours_ago(param=h)": {
+        "one": "För 1 timme sedan",
+        "other": "För {h} timmar sedan"
+      },
+      "days_ago(param=d)": {
+        "one": "För 1 dag sedan",
+        "other": "För {d} dagar sedan"
+      }
+    }
+  },
+  "settings": {
+    "title": "Inställningar",
+    "sections": {
+      "general": "Allmänt",
+      "more": "Fler alternativ"
+    },
+    "language": "Språk",
+    "theme": {
+      "title": "Tema",
+      "light": "Ljust",
+      "dark": "Mörkt",
+      "system": "Systemets"
+    },
+    "links": {
+      "author": "Författare",
+      "thanks": "Särskilt tack till",
+      "contribute": "Bidra",
+      "report": "Rapportera ett problem"
+    }
+  },
+  "navigation": {
+    "sheets": "Lathundar",
+    "coupons": "Kuponger",
+    "settings": "Inställningar"
+  },
+  "errors": {
+    "labels": {
+      "oops": "Hoppsan!"
+    },
+    "actions": {
+      "report_issue": "Rapportera ett problem"
+    },
+    "messages": {
+      "not_found": "Vi hittade inte det du sökte efter.",
+      "unavailable": "Den begärda resursen är inte tillgänglig.",
+      "unknown": "Något gick fel. Försök igen senare."
+    }
+  },
+  "community": {
+    "contribute": "Var med i det här projektet med öppen källkod! Hjälp oss att göra appen bättre!"
+  }
+}
